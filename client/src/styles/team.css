@@ -1,0 +1,71 @@
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.team-card,
+.team-card-header,
+.team-stat-strip,
+.team-project-tags {
+  display: flex;
+}
+
+.team-card {
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.team-card-header {
+  gap: 0.95rem;
+  align-items: center;
+}
+
+.team-avatar {
+  width: 54px;
+  height: 54px;
+  border-radius: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, rgba(108, 124, 146, 0.92), rgba(106, 143, 139, 0.92));
+  color: #fff;
+  font-weight: 800;
+}
+
+.team-card-header p {
+  color: var(--ink-soft);
+}
+
+.team-stat-strip {
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.team-stat-strip div {
+  flex: 1;
+  padding: 0.9rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px solid rgba(82, 98, 110, 0.08);
+}
+
+.team-stat-strip span {
+  display: block;
+  color: var(--ink-soft);
+  margin-bottom: 0.22rem;
+}
+
+.team-project-tags {
+  gap: 0.55rem;
+  flex-wrap: wrap;
+}
+
+.team-project-tags span {
+  padding: 0.46rem 0.8rem;
+  border-radius: 999px;
+  background: rgba(106, 143, 139, 0.13);
+  color: #416561;
+  font-size: 0.88rem;
+  font-weight: 700;
+}

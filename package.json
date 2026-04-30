@@ -1,0 +1,17 @@
+{
+  "name": "team-task-manager",
+  "version": "1.0.0",
+  "description": "Full-stack Team Task Manager - MERN",
+  "scripts": {
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "start": "cd server && npm start",
+    "dev": "concurrently \"cd server && npm run dev\" \"cd client && npm start\"",
+    "build": "cd server && npm install && cd ../client && npm install && npm run build"
+  },
+  "keywords": ["mern", "task", "manager", "team"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^7.6.0"
+  }
+}

@@ -1,0 +1,43 @@
+.task-toolbar,
+.task-list-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.task-toolbar {
+  justify-content: space-between;
+}
+
+.toolbar-selects {
+  justify-content: flex-end;
+}
+
+.toolbar-selects select {
+  min-width: 180px;
+}
+
+.task-list-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1rem;
+}
+
+.task-list-card h3 {
+  font-size: 1.22rem;
+}
+
+@media (max-width: 720px) {
+  .task-list-card {
+    grid-template-columns: 1fr;
+  }
+
+  .toolbar-selects {
+    justify-content: stretch;
+    width: 100%;
+  }
+
+  .toolbar-selects select {
+    min-width: 100%;
+  }
+}
